@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pen</title>
+  </head>
+  <body>
+
+    <form action="#" method="post">
+  <fieldset>
+    <legend>Student details</legend>
+
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name" placeholder="Enter your name..." required>
+    <br>
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" placeholder="Enter your email..." required>
+    <br>
+
+    <label for="password">Password:</label>
+    <input type="password" id="password" name="password" required>
+    <br>
+
+    <label for="date">Date of birth:</label>
+    <input type="date" id="date" name="date">
+    <br>
+
+    <span>Gender:</span>
+    <input type="radio" id="male" name="gender" value="male">
+    <label for="male">Male</label>
+
+    <input type="radio" id="female" name="gender" value="female">
+    <label for="female">Female</label>
+    <br>
+
+    <label for="course">Course:</label>
+    <select id="course" name="course">
+      <option value="html">HTML</option>
+      <option value="css">CSS</option>
+      <option value="javascript">JavaScript</option>
+    </select>
+    <br>
+
+    <h2>Interests:</h2>
+    <input type="checkbox" id="coding" name="interests" value="coding">
+    <label for="coding">Coding</label>
+
+    <input type="checkbox" id="other" name="interests" value="other">
+    <label for="other">Other</label>
+    <br>
+
+    <label for="message">Message:</label><br>
+    <textarea id="message" name="message" rows="4" cols="30" placeholder="Write your message..."></textarea>
+    <br>
+
+    <button type="submit">Submit</button>
+    <button type="reset">Reset</button>
+  </fieldset>
+    </form>
+    
+  </body>
+</html>
